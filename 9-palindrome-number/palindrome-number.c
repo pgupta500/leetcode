@@ -15,7 +15,7 @@ bool isPalindrome(int x) {
         return 1;
     }
     if (digitno % 2 == 1) {
-        while (digitno != 1) {
+        while (digitno > digitcopy/2) {
             if (x/(int)pow(10,digitno-1)%10 != (x%(int)pow(10,digitcopy-digitno+1)) / (int)pow(10,digitcopy-digitno)){
                 return 0;
             }
@@ -24,7 +24,7 @@ bool isPalindrome(int x) {
         return 1;
     }
     else {
-        while(digitno != 0){
+        while(digitno > digitcopy/2){
             if ((x/(int)pow(10,digitno-1))%10 != (x%(int)pow(10,digitcopy-digitno+1)) / (int)pow(10,digitcopy-digitno)){
                 return 0;
             } 
